@@ -83,3 +83,9 @@ python -m scripts.diagnostics.run_logged scripts/mission/mission1.py
 
 Roboflow 데이터셋의 라이선스 및 출처 정보는 [README.dataset.txt](dataset/roboflow/README.dataset.txt)를 참고하세요.
 
+
+학습 이미지 414장(Train 333장 / Validation 81장)은 [압축 파일](dataset/roboflow/round1_dataset_images.zip)에 원본 그대로 포함되어 있습니다. 라벨과 설정 파일은 저장소에 직접 포함했습니다. 학습 전 저장소 루트에서 다음 명령을 실행하여 이미지 폴더를 복원하세요. 별도의 영상 파일은 포함하지 않았습니다.
+
+```bash
+python -m zipfile -e dataset/roboflow/round1_dataset_images.zip dataset/roboflow
+```
