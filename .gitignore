@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+*.cache
+.venv/
+.env
+data/debug/
+data/logs/
+*.swp
+
+# 루트 .gitignore 의 *.pt 예외: 학습된 가중치는 포함
+!models/best.pt
